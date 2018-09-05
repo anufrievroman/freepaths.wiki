@@ -3,10 +3,10 @@ This Monte Carlo code simulates phonon transport in various 3D nano-structures b
 
 ## About
 This code was developed in 2018 in The University of Tokyo by Roman Anufriev. 
-If you have some questions contact anufriev.roman@protonmail.com
+If you have some questions, contact anufriev.roman@protonmail.com
 
-## To run the simulations
-This code is written in python 2.7. To run the code, you need several additional libraries, so it is best to install Anaconda package (anaconda.com), which includes all required libraries and the Spyder editor. Open the Spyder editor and simply run the code there.
+## To run the code
+This code is written in python 2.7. To run simulations, you need several additional libraries, so it is best to install Anaconda package (anaconda.com), which includes all required libraries and the Spyder editor. Open the Spyder editor and simply run the code there.
 
 ## Simulation modes
 There are two main simulation modes: 
