@@ -1,0 +1,1 @@
+This code is written in python 2.7. To run simulations, you need several additional libraries, such as numpy, matplotlib, random and others. So it is best to install Anaconda package from anaconda.com, which includes all required libraries and the Spyder editor. Open the Spyder editor and simply run (f5) the code there.
