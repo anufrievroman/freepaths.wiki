@@ -1,4 +1,3 @@
-## Making your own structures
 **Positioning of the objects**
 
 The positions of holes and pillars (i.e. their lattices) are determined in the _hole_positioning()_ and _pillar_positioning()_ functions. These functions place holes or pillars in _x-y_ space, depending on the chosen value of the _lattice_type_ parameter, and returns coordinates of the hole or pillars centers and changes in their diameter (if any). In the _hole_coordinates_ array (Nx3), column 0 contains _x_-coordinates and column 1 contains _y_-coordinates. 
