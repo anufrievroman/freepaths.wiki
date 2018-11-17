@@ -19,9 +19,13 @@ _a=arccos(cos(phi)*cos(theta))_
 
 _a=arccos(cos(phi)*sin(abs(theta)))_
 
-**Inclined wall of the triangle**
+**Inclined wall of the triangle facing up**
 
-_a=arccos(cos(phi)*cos(theta+sign(x-x0)*(pi/2-beta)))_, where _beta_ is the half-angle of the tip of the triangle, and _sign(x-x0)_ shows from which side phonon strike the triangle.
+_a=arccos(cos(phi)*cos(theta+sign(x-x0)*(pi/2-beta)))_ for triangle facing up
+
+_a=arccos(cos(phi)*cos(theta-sign(x-x0)*(pi/2-beta)))_ for triangle facing down
+
+where _beta_ is the half-angle of the tip of the triangle, and _sign(x-x0)_ shows from which side phonon strike the triangle.
 
 **Wall of the circular hole**
 
