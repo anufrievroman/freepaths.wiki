@@ -33,11 +33,11 @@ where _p_ is the specularity probability (number between zero and one), _r_ is t
 Then the algorithm draws a random number between zero and one.
 If the number is greater than _p_ than the scattering is diffuse, otherwise specular.
 If the scattering is specular, the phonon is reflected elastically, from the surface.
-If the scattering is diffuse, the phonon is reflected in a random direction, but using the Lambert cosine distribution of probability.
+If the scattering is diffuse, the phonon is reflected in a random direction, but using the [Lambert cosine distribution](https://en.wikipedia.org/wiki/Lambert's_cosine_law) of probability.
 After the scattering, phonon continues the movement and keeps moving and being scattered until it either reaches the cold side, or returns to the hot side (*reinitialization()* function), or time of the simulation for each phonon (*timestep·number_of_timesteps*) is over.
 
 ## Internal scattering
-Beside the surface scattering, phonon can also experience internal scattering (*internal_scattering()* function). The internal scattering means all scattering processes like impurity scattering, phonon-phonon scattering (including Normal and Umklapp scatterings).
+Beside the surface scattering, phonon can also experience [internal scattering](https://en.wikipedia.org/wiki/Phonon_scattering) (*internal_scattering()* function). The internal scattering means all scattering processes like impurity scattering, phonon-phonon scattering (including Normal and Umklapp scatterings).
 In the simulation, this kind of scattering programmed to occur when certain time (relaxation time) passed since last scattering of any kind.
 In other words, if phonon runs for too long without any scatterings, it's getting more and more likely to be scattered due to phonon-phonon process.
 The relaxation time is calculated depending on the phonon frequency, temperature, and polarization (*internal_scattering_time_calculation()* function. For details, see the function and references there.
