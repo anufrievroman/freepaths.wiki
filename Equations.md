@@ -23,6 +23,7 @@ At each collision with walls, we calculate the angle between the phonon motion v
     a = arccos(cos(phi)*sin(abs(theta)))
 
 **Inclined wall of the triangle**
+
 For triangle facing up
 
     a = arccos(cos(phi)·cos(theta+sign(x-x0)·(pi/2-beta))) 
