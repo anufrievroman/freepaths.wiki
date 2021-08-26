@@ -8,7 +8,14 @@ The vector of phonon motion is given by:
 
     z = sin(phi)
 
-where _theta_ is the angle between the projection to _x-y_ plane and _y_-axis, and _phi_ is the angle to the horizontal plane.
+where _theta_ is the angle between the projection to _x-y_ plane and _y_-axis, and _phi_ is the angle to the horizontal plane. Thus, phonon moves step-by-step, using *move()* function, in the assigned direction according to the following equations:
+
+    x += sin(theta)·abs(cos(phi))·speed·timestep
+
+    y += cos(theta)·abs(cos(phi))·speed·timestep
+
+    z += sin(phi)·speed·timestep
+
 
 ### Angles to the walls
 
