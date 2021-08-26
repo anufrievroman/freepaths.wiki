@@ -1,6 +1,8 @@
 The algorithm runs the simulations step-by-step and phonon-by-phonon. 
 For each phonon of all phonons (*number_of_phonons*), sequentially, the algorithm calculate trajectory step-by-step, with a timestep (*timestep*) and for as many timesteps as required for the phonon to reach the cold side or until a maximum number of timesteps (*number_of_timesteps*) is reached.
 
+![screenshot](https://raw.githubusercontent.com/anufrievroman/Monte-Carlo/master/screenshot.png)
+
 ## Initialization
 
 At the beginning of time, each phonon is generated at the hot side.
