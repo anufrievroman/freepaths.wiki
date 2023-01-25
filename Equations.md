@@ -2,19 +2,19 @@
 
 The vector of phonon motion is given by:
 
-    x = sin(theta)·abs(cos(phi))
+$x = sin(\theta)·abs(cos(\phi))$
 
-    y = cos(theta)·abs(cos(phi))
+$y = cos(\theta)·abs(cos(\phi))$
 
-    z = sin(phi)
+$z = sin(\phi)$
 
-where _theta_ is the angle between the projection to _x-y_ plane and _y_-axis, and _phi_ is the angle to the horizontal plane. Thus, phonon moves step-by-step, using *move()* function, in the assigned direction according to the following equations:
+where $\theta$ is the angle between the projection to _x-y_ plane and _y_-axis, and $\phi$ is the angle to the horizontal plane. Thus, phonon moves step-by-step, using *move()* function, in the assigned direction according to the following equations:
 
-    x += sin(theta)·abs(cos(phi))·speed·timestep
+$x += sin(\theta)·abs(cos(\phi))·speed·timestep$
 
-    y += cos(theta)·abs(cos(phi))·speed·timestep
+$y += cos(\theta)·abs(cos(\phi))·speed·timestep$
 
-    z += sin(phi)·speed·timestep
+$z += sin(\phi)·speed·timestep$
 
 
 ### Angles to the walls
@@ -23,30 +23,30 @@ At each collision with walls, we calculate the angle between the phonon motion v
 
 **Horizontal wall**
 
-    a = arccos(cos(phi)·cos(theta))
+$\alpha = arccos(cos(\phi)·cos(\theta))$
 
 **Vertical wall**
 
-    a = arccos(cos(phi)*sin(abs(theta)))
+$\alpha = arccos(cos(\phi)*sin(abs(\theta)))$
 
 **Inclined wall of the triangle**
 
 For triangle facing up
 
-    a = arccos(cos(phi)·cos(theta+sign(x-x0)·(pi/2-beta))) 
+$\alpha = arccos(cos(\phi)·cos(\theta+sign(x-x_0)·(\pi/2-\beta)))$
 
 For triangle facing down
 
-    a = arccos(cos(phi)·cos(theta-sign(x-x0)·(pi/2-beta))) 
+$\alpha = arccos(cos(\phi)·cos(\theta-sign(x-x_0)·(\pi/2-\beta)))$
 
-where _beta_ is the half-angle of the tip of the triangle, and _sign(x-x0)_ shows from which side phonon strike the triangle.
+where $\beta$ is the half-angle of the tip of the triangle, and $sign(x-x_0)$ shows from which side phonon strike the triangle.
 
 **Wall of the circular hole**
 
-    a = arccos(cos(phi)·cos(theta+sign(y-y0)·tangent_theta))
+$\alpha = arccos(cos(\phi)·cos(\theta+sign(y-y_0)·tangent_theta))$
 
 where 
 
-    tangent_theta = arctan((x-y0)/(y-y0))
+$tangent_theta = arctan((x-y_0)/(y-y)0))$
 
-is the normal to the surface of the circle, with _x0_ and _y0_ as circle center coordinates.
+is the normal to the surface of the circle, with $x_0$ and $y_0$ as circle center coordinates.
