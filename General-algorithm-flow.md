@@ -9,7 +9,7 @@ At the beginning of time, each phonon is generated at the hot side.
 At the this moment, each phonon is assigned a frequency (wavelength) in the and random direction.
 The frequency is assigned according to the Plank distribution of phonon frequencies at this temperature (*T*).
 See the picture above for the example of the Plank distribution function.
-From the assigned frequency, algorithm determines the phonon group velocity ($v$) from the phonon dispersion in the given material.
+From the assigned frequency, algorithm determines the phonon group velocity (*v*) from the phonon dispersion in the given material.
 
 The phonon starts moving step-by-step, using *move()* function, in the assigned direction according to the following equations:
 
