@@ -43,10 +43,10 @@ where $\beta$ is the half-angle of the tip of the triangle, and $sign(x-x_0)$ sh
 
 **Wall of the circular hole**
 
-$\alpha = arccos(cos(\phi)·cos(\theta+sign(y-y_0)·tangent_theta))$
+$\alpha = arccos(cos(\phi)·cos(\theta+sign(y-y_0)·\theta_{tangent}))$
 
 where 
 
-$tangent_theta = arctan((x-y_0)/(y-y)0))$
+$\theta_{tangent} = arctan((x-y_0)/(y-y)0))$
 
 is the normal to the surface of the circle, with $x_0$ and $y_0$ as circle center coordinates.
