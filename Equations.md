@@ -51,7 +51,7 @@ $\theta_{tangent} = arctan((x-y_0)/(y-y)0))$
 
 is the normal to the surface of the circle, with $x_0$ and $y_0$ as circle center coordinates.
 
-## Specular scattering probablibity
+## Specular scattering probability
 
 Then, specular scattering probability, determined by Soffer's equation: 
 
