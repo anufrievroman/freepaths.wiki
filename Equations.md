@@ -1,4 +1,4 @@
-### Motion equations
+## Motion equations
 
 The vector of phonon motion is given by:
 
@@ -17,7 +17,7 @@ $y += cos(\theta)·abs(cos(\phi))·speed·timestep$
 $z += sin(\phi)·speed·timestep$
 
 
-### Angles to the walls
+## Angles to the walls
 
 At each collision with walls, we calculate the angle between the phonon motion vector and the normal vectors to the walls of different kinds:
 
@@ -50,3 +50,11 @@ where
 $\theta_{tangent} = arctan((x-y_0)/(y-y)0))$
 
 is the normal to the surface of the circle, with $x_0$ and $y_0$ as circle center coordinates.
+
+## Specular scattering probablibity
+
+Then, specular scattering probability, determined by Soffer's equation: 
+
+$p = exp(-16 \pi ^2 \sigma^2 cos^2(\alpha) / \lambda ^2)$
+
+where $p$ is the specularity probability (number between zero and one), $\sigma$ is the surface roughness, $\alpha$ is the angle to the surface, and $\lambda$ is the wavelength of the phonon.
