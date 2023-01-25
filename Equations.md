@@ -8,13 +8,13 @@ $y = cos(\theta)·abs(cos(\phi))$
 
 $z = sin(\phi)$
 
-where $\theta$ is the angle between the projection to _x-y_ plane and _y_-axis, and $\phi$ is the angle to the horizontal plane. Thus, phonon moves step-by-step, using *move()* function, in the assigned direction according to the following equations:
+where $\theta$ is the angle between the projection to _x-y_ plane and _y_-axis, and $\phi$ is the angle to the horizontal plane. Thus, phonon moves step-by-step, using `move()` function, in the assigned direction according to the following equations:
 
-$x += sin(\theta)·abs(cos(\phi))·speed·timestep$
+$\Delta x = sin(\theta)·abs(cos(\phi))·speed·timestep$
 
-$y += cos(\theta)·abs(cos(\phi))·speed·timestep$
+$\Delta y = cos(\theta)·abs(cos(\phi))·speed·timestep$
 
-$z += sin(\phi)·speed·timestep$
+$\Delta z = sin(\phi)·speed·timestep$
 
 
 ## Angles to the walls
