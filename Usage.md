@@ -32,5 +32,5 @@ In this mode, the thermal conductivity at a given temperature (_T_) is calculate
 
 $\kappa = \frac{1}{6\pi^2} \sum_{j} \int \frac{\hslash^2\omega_j^2(q)}{k_bT^2} \frac{\exp\left[\hslash\omega_j(q)/k_bT\right]}{(\exp\left[\hslash\omega_j(q)/k_bT\right]-1)^2} v_j^2(q) \tau_j(q,T) q^2 dq $
 
-where $k_b$ is the Boltzmann constant, $\omega_j(q)$ and $v_j(q)$ are the frequency and group velocity on the branch $j$ of the SiC phonon dispersion at the wavevector $q$. The relaxation time (or mean free path) is calculated by running phonons through the structure and measuring the distances between diffuse scattering events.
+where $k_b$ is the Boltzmann constant, $\omega_j(q)$ and $v_j(q)$ are the frequency and group velocity on the branch $j$ of the SiC phonon dispersion at the wavevector $q$. The phonon relaxation time $\tau$ (or the phonon mean free path given by $v_j(q)/\tau$) is measured by running phonons through the structure and recording the average of the distances between diffuse scattering events.
 
