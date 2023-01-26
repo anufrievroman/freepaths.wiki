@@ -1,6 +1,18 @@
 ### Examples and defaults
 In the [examples](https://github.com/anufrievroman/freepaths/tree/master/examples) folder, you'll find several typical input files. Also, in the file [default_config.py](https://github.com/anufrievroman/freepaths/blob/master/freepaths/default_config.py), you'll find all possible config values that can be used in the input file. Some of them are interlined, so that for example if you set `INCLUDE_HOLES = True`, you must also provide various hole-related parameters. If some parameters are not provided, they'll be taken from the [default config](https://github.com/anufrievroman/freepaths/blob/master/freepaths/default_config.py).
 
+To begin, you can start with a simple set of most basic parameters, for example:
+```
+OUTPUT_FOLDER_NAME             = "Simple example"
+NUMBER_OF_PHONONS              = 500
+NUMBER_OF_TIMESTEPS            = 60000
+TIMESTEP                       = 2e-12
+T                              = 4
+THICKNESS                      = 150e-9
+WIDTH                          = 500e-9
+LENGTH                         = 2200e-9
+```
+
 ### Positioning holes and pillars
 
 To place holes or pillars in the structure, user needs set `INCLUDE_HOLES = True` or `INCLUDE_PILLARS = True` and fill the `HOLE_COORDINATES` or `PILLAR_COORDINATES` array (N×3), in which column 0 contains _x_-coordinates and column 1 contains _y_-coordinates. 
