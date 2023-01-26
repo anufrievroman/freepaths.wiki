@@ -47,7 +47,7 @@ $\alpha = arccos(cos(\phi)·cos(\theta+sign(y-y_0)·\theta_{tangent}))$
 
 where 
 
-$\theta_{tangent} = arctan((x-y_0)/(y-y)0))$
+$\theta_{tangent} = arctan((x-x_0)/(y-y_0))$
 
 is the normal to the surface of the circle, with $x_0$ and $y_0$ as circle center coordinates.
 
