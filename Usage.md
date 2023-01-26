@@ -28,7 +28,7 @@ Alternatively, you can run FreePATHS in the mean free path sampling mode, which 
 
 The thermal conductivity will be output in the terminal. However, other statistical quantities and plots will still be calculated and output in the `Results` folder. 
 
-In this mode, the thermal conductivity ($\kappa$) at a given temperature ($T$) is calculated as:
+In this mode, the thermal conductivity at a given temperature (_T_) is calculated as:
 
 $\kappa = \frac{1}{6\pi^2} \sum_{j} \int \frac{\hslash^2\omega_j^2(q)}{k_bT^2} \frac{\exp\left[\hslash\omega_j(q)/k_bT\right]}{(\exp\left[\hslash\omega_j(q)/k_bT\right]-1)^2} v_j^2(q) \tau_j(q,T) q^2 dq $
 
