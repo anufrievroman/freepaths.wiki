@@ -34,3 +34,7 @@ $\kappa = \frac{1}{6\pi^2} \sum_{j} \int \frac{\hslash^2\omega_j^2(q)}{k_bT^2} \
 
 where $k_b$ is the Boltzmann constant, $\omega_j(q)$ and $v_j(q)$ are the frequency and group velocity on the branch $j$ of the SiC phonon dispersion at the wavevector $q$. The phonon relaxation time $\tau$ (or the phonon mean free path given by $v_j(q)/\tau$) is measured by running phonons through the structure and recording the average of the distances between diffuse scattering events.
 
+## Troubleshooting
+
+- Rarely, phonons may enter a hole in the structure or break out of structure boundaries. To reduce the impact of this bug, reduce the TIMESTEP parameter. However, this is usually happens once per many thousand collisions and has negligible impact on the final statistics.
+- If you have error similar to Cannot mix incompatible Qt library (5.15.7) with this library (5.15.8) that likely means that you have a program like qt5ct that didn't upgrade to the latest Qt library with rest of the system.
