@@ -2,8 +2,11 @@ FreePATHS is a command line application, so it runs inside Linux, MacOS, or Wind
 
 There are two modes of using the program. Main mode traces a large number of phonons through a structure and collects statistics about their paths. The MFP sampling mode measures phonon mean free paths using a small number of phonons and calculates the thermal conductivity by integrating phonon dispersion. 
 
+## Demo
 
-### Main mode
+First, if you simply run `freepaths` without specifying an input file, the program will run a demo simulation and output some demo results.
+
+## Main mode
 
 In the main mode, the program traces large number of phonons through a structure and calculates various statistical distributions and maps. In this mode, the thermal conductivity will be calculated via Fourier law. Note that the thermal conductivity will be correct only in the absence of holes.
 
@@ -15,12 +18,10 @@ In the `examples` folder, you will find example input files. Try using one of th
 
 `freepaths simple_nanowire.py`
 
-However, if you simply run `freepaths` without specifying an input file, the program will run a demo simulation.
-
 After the simulation, see the results in a newly created `Results` folder.
 
 
-### MFP sampling mode
+## MFP sampling mode
 
 Alternatively, you can run FreePATHS in the mean free path sampling mode, which is designed to calculate the thermal conductivity by integrating phonon dispersion, as explained below. To run the program in this mode, reduce the number of phonons to about 30 and add `-s` flag in the command:
 
